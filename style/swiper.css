@@ -1,0 +1,109 @@
+.swiper-main-container {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+  }
+  
+  .swiper-card {
+    transition: transform 0.5s ease-out;
+  }
+  
+  .swiper-container {
+    height: 80%;
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+  }
+  
+  .swiper-button {
+    right: 0;
+    width: 45px;
+    height: 45px;
+    position: absolute;
+    top: calc(50% - 22.5px);
+    z-index: 1;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 0 0 10px 1px rgba(0,0,0,0.15);
+    cursor: pointer;
+    display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-align-items: center;
+    align-items: center;
+    transition: opacity 0.3s, box-shadow 0.3s;
+    margin-right: 10px;
+  }
+  
+  .swiper-button:after {
+      content: '';
+      display: -webkit-inline-flex;
+      display: inline-flex;
+      background-image: url(data:image/svg+xml;charset=utf,%3Csvg%20viewBox%3D%220%200%2012%209%22%20version%3D%221.1%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20xmlns%3Axlink%3D%22http%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%22%3E%3Cg%20id%3D%22Final-V2-0%22%20stroke%3D%22none%22%20stroke-width%3D%221%22%20fill%3D%22none%22%20fill-rule%3D%22evenodd%22%3E%20%3Cg%20id%3D%22v2-0--Final%22%20transform%3D%22translate%28-41.000000%2C%20-28.000000%29%22%20fill%3D%22%231789d5%22%3E%20%3Cpath%20d%3D%22M52.3999971%2C31.9376011%20L43.0485033%2C31.9376011%20L46.2243182%2C28.9602653%20C46.4586193%2C28.7406073%2046.4584693%2C28.3845421%2046.2243182%2C28.1647435%20C45.9900171%2C27.9450855%2045.6102153%2C27.9450855%2045.3757642%2C28.1647435%20L41.1757446%2C32.1022742%20C40.9414435%2C32.3219322%2040.9414435%2C32.6781381%2041.1755946%2C32.8976555%20L45.3756142%2C36.8351862%20C45.4927648%2C36.9450152%2045.6463655%2C37%2045.7999662%2C37%20C45.9534169%2C37%2046.1070177%2C36.9450152%2046.2243182%2C36.8350456%20C46.4586193%2C36.6155282%2046.4584693%2C36.2593223%2046.2243182%2C36.039805%20L43.0483533%2C33.0626099%20L52.3999971%2C33.0626099%20C52.7313487%2C33.0626099%2053.0001499%2C32.8106079%2052.9999999%2C32.5001055%20C52.9999999%2C32.1894624%2052.7313487%2C31.9376011%2052.3999971%2C31.9376011%20L52.3999971%2C31.9376011%20Z%22%20id%3D%22Arrow%22%20transform%3D%22translate%2847.000000%2C%2032.500000%29%20rotate%28-180.000000%29%20translate%28-47.000000%2C%20-32.500000%29%22%3E%3C%2Fpath%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: cover;
+      font-size: 11px;
+      line-height: 32px;
+      width: 13px;
+      height: 10px;
+      width: 16px;
+      height: 12px;
+  }
+  
+  .swiper-button.left {
+    margin-left: 10px;
+    left: 0;
+  }
+  
+  .swiper-button.left:after {
+    transform: rotate(180deg);
+  }
+  
+  .swiper-button:hover {
+    box-shadow: 0 0 10px 1px rgba(0,0,0,0.25);
+  }
+
+  .swiper-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  @media (max-width: 740px) {
+    .swiper-container {
+      position: relative;
+      /* left: 43%; */
+    }
+  
+    .swiper-card {
+      /* width: 300px; */
+      margin: 0 8px;
+      min-height: 300px;
+    }
+
+  }
+  
+  @media (min-width: 410px)and (max-width: 420px) {
+    .swiper-container {
+      /* left: 39%; */
+    }
+  }
+  
+  @media (max-width: 360px) {
+    .swiper-card {
+      /* width: 250px; */
+    }
+  }
+
+  @media (min-width: 740px) {
+    .swiper-button {
+      width: 75px;
+      height: 75px;
+    }
+  }
+  

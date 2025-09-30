@@ -1,0 +1,94 @@
+.contact-form {
+    position: relative;
+    background: #fff;
+    padding: 0 24px 24px;
+    box-shadow: 0 32px 40px 0 rgba(35,35,35,.16);
+    border-radius: 5px;
+    width: 100%;
+}
+
+.contact-form-input {    
+    border-radius: 4px;
+    background-color: #fff;
+    box-shadow: 0 1px 4px 0 rgba(35,35,35,.16);
+    font-size: 14px;
+    border: 1px solid transparent;
+    color: #3a3939;
+    transition: box-shadow .2s ease;
+    width: 100%;
+    padding: 18px 14px;
+}
+
+.contact-form-input input {
+    width: 100%;
+}
+
+.form-drop {
+    padding: 18px 14px;
+    position: relative;
+}
+
+.form-drop input {
+    cursor: pointer;
+}
+
+.drop-options {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+}
+
+.drop-options div {
+    padding: 18px 14px; 
+    cursor: pointer;
+}
+
+.drop-options div:hover {
+    background-color: cornsilk;
+}
+
+textarea {
+    width: 100%;
+    border: none; 
+    resize: none;
+}
+
+textarea:focus {
+    outline: none;
+}
+
+.form-button {
+    width: 100%;
+    padding: 20px 15px 19px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg,#fba342,#fbc241);
+    color: #fff;
+    box-shadow: 0 20px 4px -18px rgba(251,163,66,.32);
+    border-radius: 4px;
+    border: 0;
+    transition: box-shadow .2s ease,border-radius .2s ease,border-radius .2s ease,background-color .2s ease,color .2s ease;
+    cursor: pointer;
+    font-weight: 700;
+    text-transform: uppercase;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    outline: none;
+}
+
+.form-button:hover {
+    background: linear-gradient(90deg,#fba342,#fba342);
+    box-shadow: 0 24px 12px -19px rgba(251,163,66,.56);
+}
+
+.form-button:active {
+    box-shadow: none;
+}
+
+@media (min-width: 769px) {
+    .contact-form {
+        width: 60%;
+        margin: 0 auto;
+    }
+}

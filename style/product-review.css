@@ -1,0 +1,65 @@
+
+.header-img {
+    background-image: url('../img/cinderella.png');
+    background-position: center;
+    background-size: cover;
+    height: 500px;
+    margin: 20px 0;
+}
+
+.cinderella-product-img {
+   width: 100%;
+}
+
+.cinderella-product-review-img {
+    width: 100%;
+}
+
+.product-review-img {
+    height: auto;
+    width: 100%;
+}
+
+.fa-pencil-alt {
+    font-size: 16px;
+    color: #cb0d39;
+    margin-right: 5px;
+}
+
+.fa-calendar-alt {
+    font-size: 16px;
+    color: #cb0d39;
+    margin:0 5px;
+}
+
+.fas {
+    margin-right: 10px;
+}
+
+.fa-check {
+    color: lightgreen;
+}
+
+.fa-times {
+    color: lightcoral;
+}
+
+.info-icon {
+    font-size: 200px;
+    color: #cb0d39;
+  }
+  
+
+.feedbacks img {
+    width: 300px;
+    height: 300px;
+}
+
+.pricing {
+    width: 80%;
+}
+
+h1 {
+    margin-top: 80px;
+}
+

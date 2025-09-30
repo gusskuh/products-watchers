@@ -1,0 +1,30 @@
+.pros-cons.okinawa {
+    display: flex;
+    flex-direction: column;
+}
+
+.pros-cons.okinawa .pros div {
+    display: flex;
+}
+
+.product-overview.okinawa {
+    max-width: unset;
+}
+
+.pros i {
+    padding-top: 5px;
+}
+
+@media (max-width: 767px) {
+    .product-overview.okinawa div {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .product-overview.okinawa div div { 
+        width: 100%;
+    }
+
+}
+
+

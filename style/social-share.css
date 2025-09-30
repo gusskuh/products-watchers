@@ -1,0 +1,56 @@
+.social-share-container {
+    display: flex;
+}
+
+.social-share-container a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform ease-in-out 0.1s;
+}
+
+.social-share-container a:hover {
+    transform: translateY(-5px);
+}
+
+.social-share-container .fab {
+    margin-right: 5px;
+}
+
+.fb-share {
+    color: white;
+    background-color: rgb(59, 89, 152);
+    padding: 10px;
+    cursor: pointer;
+}
+
+.twitter-share {
+    color: white;
+    background-color: #2488f0;
+    padding: 10px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.pinterest-share {
+    color: white;
+    background-color: rgb(203, 32, 39);
+    padding: 10px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+@media (max-width: 740px) {
+    .social-share-container span {
+        display: none;
+    }
+
+    .social-share-container a {
+        width: 50px;
+        height: 50px;
+    }
+
+    .social-share-container .fab {
+        margin-right: 0;
+    }
+}
